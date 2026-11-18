@@ -22,6 +22,10 @@ regulation in metabolic modeling." *Nature Communications* 14, 5700 (2023).
 [doi:10.1038/s41467-023-41392-6](https://doi.org/10.1038/s41467-023-41392-6) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC10502109).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Both sheets are in the Source Data file (`41467_2023_41392_MOESM13_ESM.xlsx`).
@@ -310,7 +314,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by the National Natural Science Foundation of China 62202334 (G.L.), 32171565 (H.C.), 61872418 (W.D.) and 62372494 (W.D.), Duke Kunshan Foundation (Chancellor’s Fund) (H.C.), Kunshan Government Research Fund (H.C.), and Wang-Cai Foundation Grant (H.C.)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
